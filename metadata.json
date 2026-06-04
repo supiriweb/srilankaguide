@@ -1,0 +1,8 @@
+{
+  "name": "SriLankan Guide",
+  "description": "Premium Galle Day Tour From Colombo",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
